@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.flightwingman/wingman",
+  "title": "Wingman",
+  "description": "Track flights with live status, gates, delays, inbound aircraft and connection risk.",
+  "websiteUrl": "https://flightwingman.com/mcp",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.flightwingman.com/mcp"
+    }
+  ]
+}
