@@ -4,7 +4,7 @@
   "title": "Wingman",
   "description": "Track flights with live status, gates, delays, inbound aircraft and connection risk.",
   "websiteUrl": "https://flightwingman.com/mcp",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "remotes": [
     {
       "type": "streamable-http",
